@@ -27,7 +27,7 @@ The tracker provides:
 ✨ Features
 
 📆 Daily Tracking
-Track up to **10 different habits** across the days of the month.
+Track up to **10 different habits** across the days of the month.(You can always Add more Habits)
 
 📊 Weekly Organization
 The month is divided into five sections:
